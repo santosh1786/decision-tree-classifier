@@ -1,1 +1,2 @@
 - 2019-09-30: Refactor utility functions
+- 2019-09-30: Minor code style improvements
